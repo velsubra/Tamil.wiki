@@ -1,6 +1,6 @@
 ### Prerequisites
 * Java (1.7 or 1.8)
-* Maven (works with [homebrew](http://brew.sh/) `brew install maven`
+* Maven (works with [homebrew](http://brew.sh/) `brew install maven`)
 
 ### Steps to run app
 * Make sure to switch to `develop` branch after cloning the repository.
