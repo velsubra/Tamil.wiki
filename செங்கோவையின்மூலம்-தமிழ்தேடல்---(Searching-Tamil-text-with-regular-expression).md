@@ -1,0 +1,2 @@
+# 1. தொடக்கவுரை (Introduction)
+Regular expressions are a great way to express what we want to search. Almost all the computer languages support regular expression to search any text. However, They can not search text containing characters with specific properties. It is a well known that Tamil character has many properties. An ability to search for Tamil text with certain properties is very much required in many areas of Tamil computing. I propose a Java Based implementation of such a regular expression engine. This idea can be easily integrated to other languages as well.  
