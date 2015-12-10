@@ -19,10 +19,10 @@ This should be implemented as a standalone library first. Then, different applic
 The deliverable will provide a following capabilities 
   * A pre-defined set of regular expressions. 
     
-        **${நெடில்} will mean any நெடில் Tamil Character. 
-        **${நெடில்}+ will mean 1 or more continuous நெடில் characters. 
-        **${வெண்டளை} would match a வெண்டளை between two words after examining their யாப்பு  form. 
-        **${குறள்} will match a குறள் after making sure it compiles all the requirements for a குறள்வெண்பா.
+        ${நெடில்} will mean any நெடில் Tamil Character. 
+        ${நெடில்}+ will mean 1 or more continuous நெடில் characters. 
+        ${வெண்டளை} would match a வெண்டளை between two words after examining their யாப்பு  form. 
+        ${குறள்} will match a குறள் after making sure it compiles all the requirements for a குறள்வெண்பா.
   * A way to define custom expressions. Eg) Once after defining வன்றொடர்க்குற்றியலுகரம் = ${எழுத்து}*${வலிமெய்}${வலியுகரவரிசை}, the expression ${(வன்றொடர்க்குற்றியலுகரம்)} would match any வன்றொடர்க்குற்றியலுகரம்.
   * A way to compile a regular expression which could be in-built or custom defined. 
   * A way to search for a compiled  pattern.
@@ -32,4 +32,12 @@ The deliverable will provide a following capabilities
 
 ## 2.1 Stages and Deliverables
 The project is straight forward. This would deliver Java API that can compile a Tamil regular expression once and and the compiled expression can be used to search the patter for multiple times efficiently.
+
+  TamilPatter p = TamilPatter.compile("${குறள்}"); 
+  Matcher m = p.matcher("தொடிற்சுடின் அல்லது காமநோய் போல 
+                         விடிற்சுடல் ஆற்றுமோ தீ");
+  m.matches()  will return true.
+
+
+   
 
