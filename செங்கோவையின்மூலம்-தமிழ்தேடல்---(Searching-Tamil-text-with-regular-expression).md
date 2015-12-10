@@ -38,7 +38,7 @@ The project is straight forward. This would deliver Java API that can compile a 
                               விடிற்சுடல் ஆற்றுமோ தீ");
        m.matches()  will return true.
 
-
+--------
         TamilPatter p = TamilPatter.compile("${வெண்டளை}"); 
         int count = 0;
         Matcher m = p.matcher("தொடிற்சுடின் அல்லது காமநோய் போல 
@@ -48,6 +48,19 @@ The project is straight forward. This would deliver Java API that can compile a 
         } 
         The value of count will be here 6.
 
+Since the implementation is almost ready, this can be delivered in a couple of weeks. The source code is already in the public domain. TVA might create policies for this to be used by commercial software systems developed by third parties.
  
+
+#3. (Methodology / Architecture)
+This follows general java API development practice. The package for the API classes could be in tamil.lang.regex
+
+#4. Project Team Organization
+This was developed in the pubic domain with ideas from different folks notably from a Tamil scholar Hari Krishnan on implementing search semantics around grammar for veNba.
+
+#5. Development Environment
+It is Java 1.7. As previously noted. search applications should be developed on top of this. Search application must be developed on any Java based server environments as web applications. Those web applications can be exposed for public usage. 
+
+#6. Standards, Conventions and Guidelines 
+
    
 
