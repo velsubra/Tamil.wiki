@@ -17,10 +17,16 @@ This project has been partially implemented on top of the Standard Java regular 
 This should be implemented as a standalone library first. Then, different applications can be built using the search library. The scope of the proposal does not include implementing any end user application. However, sample applications using the library shall be created to show case how an useful application may be implemented. E.g) a web application that allows the end users to search sangam literature can be built on the library that this project can deliver.
 
 The deliverable will provide a following capabilities 
-  * A pre-defined set of regular expressions. E.g) ${நெடில்} will mean any நெடில் Tamil Character. ${நெடில்}+ will mean 1 or more continuous நெடில் characters.
+  * A pre-defined set of regular expressions. 
+    
+        **${நெடில்} will mean any நெடில் Tamil Character. 
+        **${நெடில்}+ will mean 1 or more continuous நெடில் characters. 
+        **${வெண்டளை} would match a வெண்டளை between two words after examining their யாப்பு  form. 
+        **${குறள்} will match a குறள் after making sure it compiles all the requirements for a குறள்வெண்பா.
   * A way to define custom expressions. Eg) Once after defining வன்றொடர்க்குற்றியலுகரம் = ${எழுத்து}*${வலிமெய்}${வலியுகரவரிசை}, the expression ${(வன்றொடர்க்குற்றியலுகரம்)} would match any வன்றொடர்க்குற்றியலுகரம்.
-  * A way to compile a regular expression which can be either defined by the system or by the users
-  * A way to search for the compiled  pattern
+  * A way to compile a regular expression which could be in-built or custom defined. 
+  * A way to search for a compiled  pattern.
+   
  
 # 2. (Work Management)
 
