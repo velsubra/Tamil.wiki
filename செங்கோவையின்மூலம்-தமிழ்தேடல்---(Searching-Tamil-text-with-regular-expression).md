@@ -1,16 +1,20 @@
 # 1. தொடக்கவுரை (Introduction)
 
-செங்கோவையின்மூலம்  தேடும் வழிமுறைகளை அனைத்து கணிமொழிகளும் கொண்டிருக்கின்றன. இருப்பினும் அவைகளால் எழுத்துகளின் பண்புகளையறிந்து தேடமுடியாது. எடுத்துக்காட்டாக ஒரு கட்டுரையிலிருக்கும் வன்றொடர்க்குற்றியலுகரங்களை ஒரேகோவையின்மூலம் தேடமுடியாது. அதற்கு தனியாக சொவ்வறைகள் வடிவமைக்கப்படவேண்டும்.  தமிழெழுத்துகளனைத்தும் பலவிதமான பண்புகளைக்கொண்டிருக்கின்றனவென்பது நன்கு அறியப்பட்ட உண்மை. தமிழின் இந்த இயல்பை கருத்திலெடுத்து தேடுந்த்தேவை தமிழ்க்கணிமையில் பலவிடங்களில் எழுகின்றன.  
+செங்கோவையின்மூலம்  தேடும் வழிமுறைகளை அனைத்து கணிமொழிகளும் கொண்டிருக்கின்றன. இருப்பினும் அவைகளால் எழுத்துகளின் பண்புகளையறிந்து தேடமுடியாது. எடுத்துக்காட்டாக ஒரு கட்டுரையிலிருக்கும் வன்றொடர்க்குற்றியலுகரங்களை ஒரேகோவையின்மூலம் தேடமுடியாது. அதற்கு தனியாக சொவ்வறைகள் வடிவமைக்கப்படவேண்டும்.  தமிழெழுத்துகளனைத்தும் பலவிதமான பண்புகளைக்கொண்டிருக்கின்றனவென்பது நன்கு அறியப்பட்ட உண்மை. தமிழின் இந்த இயல்பை கருத்திலெடுத்து தேடுந்தேவை தமிழ்க்கணிமையில் பலவிடங்களில் எழுகின்றன.  கணிமொழியான யாவாவில் தமிழ்மொழியின் இயல்பை உள்ளடக்கி,    தமிழ்ச்செங்கோவையின்மூலம் தேடும் வழிமுறைகளை ஏற்படுத்துவதே இந்த முன்மொழிவு ஆகும். இந்த யோசனை யாவாவில் முதலிற்செயற்படுத்தப்பட்டாலும் வேறு கணிமொழிகளிலும் செயற்படுத்தப்படமுடியும்.  
 
 
- 
 Almost all the computer languages support regular expressions to search any text for specific patterns. However, They can not search for text containing characters-with-specific-properties. It is  well known that Tamil characters have many properties. An ability to search for Tamil text with certain properties is very much required in many areas of Tamil computing.  I propose a Java Based implementation of such a regular expression engine. This idea can be easily extended to other programming languages as well.  
 
 ## 1.1 செங்கோவைவழித்தேடல் ஏன் முக்கியத்துவம்பெற்றது? (Purpose of the Proposal)
-நாம் தேட எண்ணும் ஒன்றை மிகவுஞ்சரியாகச்சொல்ல செங்கோவைகள் உதவுகின்றன. 
+செங்கோவைவழித்தேடல் மிகவும்  வலிமைவாய்ந்ததாகும். நாம் தேட எண்ணும் ஒன்றை மிகவுஞ்சரியாகச்சொல்ல செங்கோவைகள் உதவுகின்றன.  தமிழ்க்கணிமையில் பலநேரங்களில் தமிழ்ப்பாங்கைக்கொண்டு தேடுந்தேவை எழுகிறது. எடுத்துக்காட்டாக, கொடுக்கப்பட்ட சொல் வன்றொடர்க்குற்றியலுகரமாவென்று எப்படி அறிவது. அல்லது கொடுக்கப்பட்ட 7 சீர்களும் திருக்குறளாயிருக்கமுடியுமா?  இதுபோன்ற கேள்விகளுக்கு தமிழ்ச்செங்கோவையின்மூலம் நம்மால் பதிலளிக்கமுடியும். 
+
 Regular expressions are a powerful  mechanism with respect to searching text. They are a great way to express what we want to search, in a concise and precise way. Tamil computing requires to identify a word or a series of words based on its properties. For, how will we find if a Tamil word is வன்றொடர்க்குற்றியலுகரம்,  or even the two lines you got is could be திருக்குறள். A regular expression engine that can search text based on properties will be very useful in such cases. ${குறள்} can represent a pattern for திருக்குறள்.
 
 ## 1.2 சொவ்வறைஞர்பற்றிய குறிப்பு   (Overview of the Developer)
+எனது பெயர்: வேல்முருகன் சுப்பிரமணியன். 
+கடந்த 14 ஆண்டுகாலமாக  சொவ்வறைகளை பெருநிறுவனங்களில்  வடிமைத்தும்உருவாக்கியும்வருகிறேன். 
+
+My Name : Velmurugan Subramanian
 I have been in the software development industry for over 14 years. I love to model and code anything that I understand technically. 
 
 ## 1.3 திட்டமுன்மொழிவின்  பின்புலம்பற்றி  (Background of the Project Proposal)
