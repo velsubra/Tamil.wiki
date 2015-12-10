@@ -39,5 +39,15 @@ The project is straight forward. This would deliver Java API that can compile a 
        m.matches()  will return true.
 
 
+        TamilPatter p = TamilPatter.compile("${வெண்டளை}"); 
+        int count = 0;
+        Matcher m = p.matcher("தொடிற்சுடின் அல்லது காமநோய் போல 
+                               விடிற்சுடல் ஆற்றுமோ தீ");
+        while(m.find()) {
+          count ++;
+        } 
+        The value of count will be here 6.
+
+ 
    
 
