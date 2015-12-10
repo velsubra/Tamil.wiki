@@ -26,6 +26,8 @@ The deliverable will provide a following capabilities
   * A way to define custom expressions. Eg) Once after defining வன்றொடர்க்குற்றியலுகரம் = ${எழுத்து}*${வலிமெய்}${வலியுகரவரிசை}, the expression ${(வன்றொடர்க்குற்றியலுகரம்)} would match any வன்றொடர்க்குற்றியலுகரம்.
   * A way to compile a regular expression which could be in-built or custom defined. 
   * A way to search for a compiled  pattern.
+
+
    
  
 # 2. (Work Management)
@@ -47,6 +49,10 @@ The project is straight forward. This would deliver Java API that can compile a 
           count ++;
         } 
         The value of count will be here 6.
+
+------
+It is to be noted that the search engine is not just for Yaappu. Eg) the expression ${வன்றொடர்க்குற்றியலுகரம்}${இடைவெளி}${வலி} can find a match at "அவனுக்கு கொடுத்தான்" while it does not find any match at
+அவனுக்குக் கொடுத்தான். I
 
 Since the implementation is almost ready, this can be delivered in a couple of weeks. The source code is already in the public domain. TVA might create policies for this to be used by commercial software systems developed by third parties.
  
