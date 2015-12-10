@@ -66,5 +66,12 @@ It uses standard Java API guidelines. Provides API documentation, Sample code as
 #7. Assumptions, Dependencies and Constraints
 This API is built on Java and thus it needs Java Runtime Environment (1.7 or later) to use this API
 
-   
+#8 Risk Management   
+This project as such does not have any risks. However, this is usable only if we develop web applications on top of this.
 
+
+#9. Monitoring, Controlling and Reporting Mechanisms
+Not scoped 
+
+#10. Acceptance Criteria
+We need Java based Application developer to evaluate this API and use it in the sub-sequent applications.  This requires JRE 1.7 or later. Further requirements on software and hardware will be determined by the applications that are built on top of this. The source code of this API is absolutely free and must be put on the public domain for further extension and enhancements.
