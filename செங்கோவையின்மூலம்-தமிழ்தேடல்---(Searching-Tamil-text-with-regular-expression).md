@@ -1,6 +1,8 @@
 # 1. தொடக்கவுரை (Introduction)
 
-செங்கோவையின்மூலம்  தேடும் வழிமுறைகளை அனைத்து கணிமொழிகளும் கொண்டிருக்கின்றன. 
+செங்கோவையின்மூலம்  தேடும் வழிமுறைகளை அனைத்து கணிமொழிகளும் கொண்டிருக்கின்றன. இருப்பினும் அவைகளால் எழுத்துகளின் பண்புகளையறிந்து தேடமுடியாது. எடுத்துக்காட்டாக ஒரு கட்டுரையிலிருக்கும் வன்றொடர்க்குற்றியலுகரங்களை ஒரேகோவையின்மூலம் தேடமுடியாது. அதற்கு தனியாக சொவ்வறைகள் வடிவமைக்கப்படவேண்டும்.  தமிழெழுத்துகளனைத்தும் பலவிதமான பண்புகளைக்கொண்டிருக்கின்றனவென்பது நன்கு அறியப்பட்ட உண்மை. தமிழின் இந்த இயல்பை கருத்திலெடுத்து தேடுந்த்தேவை தமிழ்க்கணிமையில் பலவிடங்களில் எழுகின்றன.  
+
+
  
 Almost all the computer languages support regular expressions to search any text for specific patterns. However, They can not search for text containing characters-with-specific-properties. It is  well known that Tamil characters have many properties. An ability to search for Tamil text with certain properties is very much required in many areas of Tamil computing.  I propose a Java Based implementation of such a regular expression engine. This idea can be easily extended to other programming languages as well.  
 
