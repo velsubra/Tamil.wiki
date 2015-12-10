@@ -18,9 +18,12 @@ This should be implemented as a standalone library first. Then, different applic
 
 The deliverable will provide a following capabilities 
   * A pre-defined set of regular expressions. E.g) ${நெடில்} will mean any நெடில் Tamil Character. ${நெடில்}+ will mean 1 or more continuous நெடில் characters.
+  * A way to define custom expressions. Eg) Once after defining வன்றொடர்க்குற்றியலுகரம் = ${எழுத்து}*${வலிமெய்}${வலியுகரவரிசை}, the expression ${(வன்றொடர்க்குற்றியலுகரம்)} would match any வன்றொடர்க்குற்றியலுகரம்.
+  * A way to compile a regular expression which can be either defined by the system or by the users
+  * A way to search for the compiled  pattern
  
 # 2. (Work Management)
 
 ## 2.1 Stages and Deliverables
-     The project is straight forward. This would deliver Java API that can compile a Tamil regular expression once and and the compiled expression can be used to search the patter for multiple times efficiently.
+The project is straight forward. This would deliver Java API that can compile a Tamil regular expression once and and the compiled expression can be used to search the patter for multiple times efficiently.
 
