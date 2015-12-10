@@ -16,5 +16,11 @@ This project has been partially implemented on top of the Standard Java regular 
 
 This should be implemented as a standalone library first. Then, different applications can be built using the search library. The scope of the proposal does not include implementing any end user application. However, sample applications using the library shall be created to show case how an useful application may be implemented. E.g) a web application that allows the end users to search sangam literature can be built on the library that this project can deliver.
 
+The deliverable will provide a following capabilities 
+  * A pre-defined set of regular expressions. E.g) ${நெடில்} will mean any நெடில் Tamil Character. ${நெடில்}+ will mean 1 or more continuous நெடில் characters.
+ 
 # 2. (Work Management)
+
+## 2.1 Stages and Deliverables
+     The project is straight forward. This would deliver Java API that can compile a Tamil regular expression once and and the compiled expression can be used to search the patter for multiple times efficiently.
 
