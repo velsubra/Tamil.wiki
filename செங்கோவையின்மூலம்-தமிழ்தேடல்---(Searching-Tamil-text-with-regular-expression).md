@@ -14,5 +14,7 @@ This project has been partially implemented on top of the Standard Java regular 
 
 ## 1.4 திட்டத்தின் மேலோட்டவடிவம்  (Scope of the project)
 
-This should be implemented as a standalone library first. Then, different applications can be built using the search library. The scope of the proposal does not include implementing any end user application. However, sample applications using the library shall be created to show case how an useful application may be implemented.
+This should be implemented as a standalone library first. Then, different applications can be built using the search library. The scope of the proposal does not include implementing any end user application. However, sample applications using the library shall be created to show case how an useful application may be implemented. E.g) a web application that allows the end users to search sangam literature can be built on the library that this project can deliver.
+
+# 2. (Work Management)
 
