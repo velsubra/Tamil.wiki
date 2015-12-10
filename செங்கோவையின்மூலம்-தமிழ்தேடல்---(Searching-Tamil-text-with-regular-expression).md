@@ -1,7 +1,7 @@
 # 1. தொடக்கவுரை (Introduction)
 நாம் தேட எண்ணும் ஒன்றை மிகவுஞ்சரியாகச்சொல்ல செங்கோவைகள் உதவுகின்றன. 
 
-Almost all the computer languages support regular expressions to search any text. However, They can not search text containing characters-with-specific-properties. It is  well known that Tamil character has many properties. An ability to search for Tamil text with certain properties is very much required in many areas of Tamil computing.  I propose a Java Based implementation of such a regular expression engine. This idea can be easily extended to other programming languages as well.  
+Almost all the computer languages support regular expressions to search any text for specific patterns. However, They can not search for text containing characters-with-specific-properties. It is  well known that Tamil characters have many properties. An ability to search for Tamil text with certain properties is very much required in many areas of Tamil computing.  I propose a Java Based implementation of such a regular expression engine. This idea can be easily extended to other programming languages as well.  
 
 ## 1.1 செங்கோவைவழித்தேடல் ஏன் முக்கியத்துவம்பெற்றது? (Purpose of the Proposal)
 Regular expressions are a powerful  mechanism with respect to searching text. They are a great way to express what we want to search, in a concise and precise way. Tamil computing requires to identify a word or a series of words based on its properties. For, how will we find if a Tamil word is வன்றொடர்க்குற்றியலுகரம்,  or even the two lines you got is could be திருக்குறள். A regular expression engine that can search text based on properties will be very useful in such cases. ${குறள்} can represent a pattern for திருக்குறள்.
@@ -9,5 +9,10 @@ Regular expressions are a powerful  mechanism with respect to searching text. Th
 ## 1.2 சொவ்வறைஞர்பற்றிய குறிப்பு   (Overview of the Developer)
 I have been in the software development industry for over 14 years. I love to model and code anything that I understand technically. 
 
-## 1.3 திட்டத்தின் பின்புலம்பற்றி  (Background of the Project Proposal)
-This project has been implemented on top of the Standard Java regular expression engine. The implemented Tamil regular expression engine is currently capable of generating standard Java regular expression which is then further compiled by Java. (However, it will be much more performant if we develop a native Tamil regular expression engine. This could be proposed independently after assessing the usage of current implementation) 
+## 1.3 திட்டமுன்மொழிவின்  பின்புலம்பற்றி  (Background of the Project Proposal)
+This project has been partially implemented on top of the Standard Java regular expression engine. The implemented Tamil regular expression engine is currently capable of generating standard Java regular expression which is then further compiled by Java. (However, it will be much more performant if we develop a native Tamil regular expression engine. This could be proposed independently after assessing the usage of current implementation). The current implementation can be used to search any Tamil text source including but not limited to Tamil literatures of sangam-time.  The same can also be used to detect syntactical errors and  correct them in Tamil text based on its structure (not based on the interpreted meaning). 
+
+## 1.4 திட்டத்தின் மேலோட்டவடிவம்  (Scope of the project)
+
+This should be implemented as a standalone library first. Then, different applications can be built using the search library. The scope of the proposal does not include implementing any end user application. However, sample applications using the library shall be created to show case how an useful application may be implemented.
+
