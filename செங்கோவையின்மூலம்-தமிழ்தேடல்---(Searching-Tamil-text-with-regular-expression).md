@@ -38,7 +38,7 @@ The deliverable will provide a following capabilities
 
    
  
-# 2. (Work Management)
+# 2. செயல்திட்டம் (Work Management)
 
 ## 2.1 Stages and Deliverables
 The project is straight forward. This would deliver Java API that can compile a Tamil regular expression once and and the compiled expression can be used to search the patter for multiple times efficiently.
@@ -65,7 +65,10 @@ It is to be noted that the search engine is not just for Yaappu. Eg) the express
 Since the implementation is almost ready, this can be delivered in a couple of weeks. The source code is already in the public domain. TVA might create policies for this to be used by commercial software systems developed by third parties.
  
 
-#3. (Methodology / Architecture)
+#3. ஆக்கமுறையும் ஆக்கக்கலையும் (Methodology / Architecture)
+
+இது பொதுவான யாவாவழிமுறைகளுக்கான ஆக்கக்கலைகளை பின்பற்றும்படியாக அமைக்கப்பட்டிருக்கிறது. tamil.lang.regex என்ற பொதிவின்கீழ் இந்த வழிமுறைகள் கொடுக்கப்படமுடியும்.  
+
 This follows general java API development practice. The package for the API classes could be in tamil.lang.regex
 
 #4. திட்டவுதவியாளர்கள் (Project Team Organization)
