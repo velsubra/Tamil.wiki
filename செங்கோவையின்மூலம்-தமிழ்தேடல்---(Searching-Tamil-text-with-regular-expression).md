@@ -6,7 +6,7 @@
 
 Almost all the computer languages support regular expressions to search any text for specific patterns. However, They can not search for a pattern containing characters-with-specific-properties.  It is  well known that Tamil characters have many properties. An ability to search for "Tamil text with certain properties" is very much required in many areas of Tamil computing.  I propose a Java Based implementation of such  regular expression engine. This idea can be easily extended to other programming languages as well.  
 
-Please read more [here](https://javas2-jcscdc.java.us2.oraclecloudapps.com/tamil/apidocs/tamil/lang/api/ezhuththu/EzhuththuSetDescription.html)
+Please read more [here](https://javas2-jcscdc.java.us2.oraclecloudapps.com/tamil/apidocs/tamil/lang/api/ezhuththu/EzhuththuSetDescription.html).
 
 ## 1.1 செங்கோவைவழித்தேடல் ஏன் முக்கியத்துவம்பெற்றது? (Purpose of the Proposal)
 செங்கோவைவழித்தேடல் மிகவும்  வலிமைவாய்ந்ததாகும். நாம் தேட எண்ணும் ஒன்றை மிகவுஞ்சரியாகச்சொல்ல செங்கோவைகள் உதவுகின்றன.  தமிழ்க்கணிமையில் பலநேரங்களில் தமிழ்ப்பாங்கைக்கொண்டு தேடுந்தேவை எழுகிறது. எடுத்துக்காட்டாக, கொடுக்கப்பட்ட சொல் வன்றொடர்க்குற்றியலுகரமாவென்று எப்படி அறிவது? அல்லது கொடுக்கப்பட்ட 7 சீர்களும் திருக்குறளாயிருக்கமுடியுமா?  இதுபோன்ற கேள்விகளுக்கு தமிழ்ச்செங்கோவையின்மூலம் நம்மால் பதிலளிக்கமுடியும். 
@@ -64,7 +64,7 @@ The project is straight forward. This would deliver Java API that can compile a 
 
 ------
 It is to be noted that the search engine is not just for Yaappu. Eg) the expression ${வன்றொடர்க்குற்றியலுகரம்}${இடைவெளி}${வலி} can find a match at "அவனுக்கு கொடுத்தான்" while it does not find any match at
-அவனுக்குக் கொடுத்தான்.
+அவனுக்குக் கொடுத்தான். 
 
 Since the implementation is almost ready, this can be delivered in a couple of weeks. The source code is already in the public domain. TVA might create policies for this to be used by commercial software systems developed by third parties.
  
