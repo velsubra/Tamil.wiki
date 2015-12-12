@@ -84,8 +84,11 @@ This API is built on Java and thus it needs Java Runtime Environment (1.7 or lat
 This project as such does not have any risks. However, this is usable only if we develop web applications on top of this.
 
 
-#9. Monitoring, Controlling and Reporting Mechanisms
-Not scoped 
+#9.கண்காணிப்பு, கட்டுப்பாடு மற்றும் செயல்திறனறிக்கை  (Monitoring, Controlling and Reporting Mechanisms)
+
+இவை இதன்மேலமைக்கப்படும் பயன்பாட்டுச்சொவ்வறைகளால் கொடுக்கப்படக்கூடியவை.  
+
+Not scoped at this level. They need to be scoped in the end-user applications that can be built on top of this.
 
 #10. ஏற்பளவைகள் (Acceptance Criteria)
 
