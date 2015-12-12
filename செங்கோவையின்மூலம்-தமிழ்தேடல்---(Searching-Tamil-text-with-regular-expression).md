@@ -11,14 +11,17 @@ Almost all the computer languages support regular expressions to search any text
 Regular expressions are a powerful  mechanism with respect to searching text. They are a great way to express what we want to search, in a concise and precise way. Tamil computing requires to identify a word or a series of words based on their properties. For E.g, how will we find if a Tamil word is வன்றொடர்க்குற்றியலுகரம்,  or if  the two lines with 7 words we  got  could be a திருக்குறள். A regular expression engine that can search text based on properties will be very useful in such cases. The pattern ${குறள்} can represent a pattern for திருக்குறள்.
 
 ## 1.2 சொவ்வறைஞர்பற்றிய குறிப்பு   (Overview of the Developer)
-எனது பெயர்: [வேல்முருகன் சுப்பிரமணியன்](mailto:henavel@gmail.com). 
+எனது பெயர்  [வேல்முருகன் சுப்பிரமணியன்](mailto:henavel@gmail.com). 
 கடந்த 12 ஆண்டுகாலமாக  பெருநிறுவனங்களுக்கான சொவ்வறைகளை வடிவமைப்பதிலும் உருவாக்குவதிலும் பங்குபெற்றுவருகிறேன். நுட்பத்தின்வழி விளக்கப்படவியன்றவொன்றை வடிவமைப்பதிலும் உருவாக்குவதிலும் ஆர்வங்கொண்டவன்.
 
-My Name : [Velmurugan Subramanian](mailto:henavel@gmail.com).
+My Name is [Velmurugan Subramanian](mailto:henavel@gmail.com).
 I have been in the software product development industry for over 12 years. I love to model and code anything that I understand technically. 
 
 ## 1.3 திட்டமுன்மொழிவின்  பின்புலம்பற்றி  (Background of the Project Proposal)
-This project has been partially implemented on top of the Standard Java regular expression engine. The implemented Tamil regular expression engine is currently capable of generating standard Java regular expression which is then further compiled by Java. (However, it will be much more performant if we develop a native Tamil regular expression engine. This could be proposed independently after assessing the usage of current implementation). The current implementation can be used to search any Tamil text source including but not limited to Tamil literatures of sangam-time.  The same can also be used to detect syntactical errors and  correct them in Tamil text based on its structure (not based on the interpreted meaning). 
+
+இந்த   திட்டத்தின் ஆக்கம்  நல்லமுடியும்நிலையை எட்டிவிட்டது. இருப்பினும்,  இந்த ஆக்கம் ஏற்கனவே யாவாவிலிருக்கும் அடிப்படையாக்கத்தை தழுவும்படிதான்  கட்டமைக்கப்பட்டுள்ளது. யாவாவின் அடிப்படையாக்கம்  தமிழ்போன்றமொழிகளின் தேவையை கருத்திற்கொண்டு அமைக்கப்பட்டதில்லை. எனவே, இந்த ஆக்கத்தின் வேகம் பலவழிகளில் தடைப்பட்டிருக்கின்றது. நாம் அடிப்படையாக்கத்தை தமிழ்போன்றமொழிகளை கருத்திற்கொண்டு செய்தால், இதன்வேகம் பன்மடங்கு கூடும். இருப்பினும், அதுபோன்றவற்றை செய்து, சோதித்து நல்லநிலையை எட்டச்செய்ய கடினவுழைப்பும் நேரமும் தேவை. இப்போதிருக்கும் பயன்பாடுகள் எந்த அளவிற்கு நமக்கு உதவுகின்றன, இதிலுள்ள  வேகக்குறைபாடுகள் எந்த அளவிற்கு நமது பயன்பாட்டிற்கு தடையாயிருக்கிறதென்பதைப்பொறுத்து  நாம் அடிப்படையாக்கத்தை தமிழ்வழியிற்செய்யவேண்டுமாவென்பதை தீர்மானிக்கமுடியுமென்று நான் கருதுகிறேன். இந்த ஆக்கத்தின்மூலம் சங்கத்தமிழிலக்கியங்களில்  நாம் வேண்டும்பலவற்றை  தேடமுடியும். தற்காலத்தின்  உரைநடையில் சொல்லப்படும் சந்தியிலக்கணங்களுக்கான தேடற்பாங்குகளை அமைத்து வலிமிகுந்திருக்கிறதா இல்லையாவெனபதை தேடிக்காணமுடியும்.  
+
+This project has been almost implemented on top of the Standard Java regular expression engine. The implemented Tamil regular expression engine is currently capable of generating standard Java regular expression which is then further compiled by Java. However, it will be much more performant if we develop a native Tamil regular expression engine. This could be proposed independently after assessing the usage of current implementation. The current implementation can be used to search any Tamil text source including but not limited to Tamil literatures of sangam-time.  The same can also be used to detect syntactical errors and  correct them in Tamil text based on its structure (not based on the interpreted meaning). 
 
 ## 1.4 திட்டத்தின் மேலோட்டவடிவம்  (Scope of the project)
 
@@ -35,8 +38,6 @@ The deliverable will provide a following capabilities
   * A way to compile a regular expression which could be in-built or custom defined. 
   * A way to search for a compiled  pattern.
 
-
-   
  
 # 2. செயல்திட்டம் (Work Management)
 
