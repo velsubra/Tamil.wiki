@@ -1,32 +1,34 @@
 # 1. தொடக்கவுரை (Introduction)
 
-செங்கோவையின்மூலம் தேடும் வழிமுறைகளை அனைத்து கணிமொழிகளும் கொண்டிருக்கின்றன. இருப்பினும் அவைகளால் எழுத்துகளின் பண்புகளையறிந்து தேடமுடியாது. எடுத்துக்காட்டாக, ஒரு கட்டுரையிலிருக்கும் வன்றொடர்க்குற்றியலுகரங்களை ஒரேகோவையின்மூலம் தேடமுடியாது. அதற்கு, தனியாக சொவ்வறைகள் வடிவமைக்கப்படவேண்டும்.  
+செங்கோவையின்மூலம் தேடும் வழிமுறைகளை அனைத்து கணிமொழிகளும் கொண்டிருக்கின்றன. இருப்பினும், அவைகளால் எழுத்துகளின் பண்புகளையறிந்து தேடமுடியாது. எடுத்துக்காட்டாக, ஒரு கட்டுரையிலிருக்கும் வன்றொடர்க்குற்றியலுகரங்களை ஒரேகோவையின்மூலம் தேடமுடியாது. , சொவ்வறைகள் அதற்காக தனியாக வடிவமைக்கப்படவேண்டும்.  
 
 தமிழெழுத்துகளனைத்தும் பலவிதமான பண்புகளைக்கொண்டிருக்கின்றனவென்பது நன்கு அறியப்பட்ட உண்மை. தமிழின் இந்த இயல்பை கருத்திலெடுத்து தேடுந்தேவை தமிழ்க்கணிமையில் பலவிடங்களில் எழுகின்றது.  கணிமொழியான யாவாவில் தமிழ்மொழியின் இயல்பை உள்ளடக்கி,    தமிழ்ச்செங்கோவையின்மூலம் தேடும் வழிமுறைகளை ஏற்படுத்துவதே இந்த முன்மொழிவு ஆகும். இந்த யோசனை யாவாவில் முதலிற்செயற்படுத்தப்பட்டாலும் வேறுகணிமொழிகளிலும் செயற்படுத்தப்படமுடியும்.  
 
 இதுபற்றி மேலுமறிய [இங்கு](https://javas2-jcscdc.java.us2.oraclecloudapps.com/tamil/apidocs/tamil/lang/api/ezhuththu/EzhuththuSetDescription.html) சுட்டவும்.
 
-Almost all the computer languages support regular expressions to search for any text with specific patterns. However, They can not search for a pattern containing characters-with-specific-properties.  It is  well known that Tamil characters have many properties. An ability to search for "Tamil text with certain properties" is very much required in many areas of Tamil computing.  I propose a Java Based implementation of such  regular expression engine. This idea can be easily extended to other programming languages as well.  
+Almost all the computer languages support regular expression engine to search for any text with specific patterns. However, They can not search for a pattern containing characters-with-specific-properties.  It is  well known that Tamil characters have many properties. An ability to search for "Tamil text with certain properties" is very much required in many areas of Tamil computing.  I propose a Java Based implementation of such  regular expression engine. This idea can be easily extended to other programming languages as well.  
 
 Please read more [here](https://javas2-jcscdc.java.us2.oraclecloudapps.com/tamil/apidocs/tamil/lang/api/ezhuththu/EzhuththuSetDescription.html).
 
 ## 1.1 செங்கோவைவழித்தேடல் ஏன் முக்கியத்துவம்பெற்றது? (Purpose of the Proposal)
 செங்கோவைவழித்தேடல் மிகவும்  வலிமைவாய்ந்ததாகும். நாம் தேட எண்ணும் ஒன்றை மிகவுஞ்சரியாகச்சொல்ல செங்கோவைகள் உதவுகின்றன.  தமிழ்க்கணிமையில் பலநேரங்களில் தமிழ்ப்பாங்கைக்கொண்டு தேடுந்தேவை எழுகிறது. எடுத்துக்காட்டாக, கொடுக்கப்பட்ட சொல் வன்றொடர்க்குற்றியலுகரமாவென்று எப்படி அறிவது? அல்லது கொடுக்கப்பட்ட 7 சீர்களும் திருக்குறளாயிருக்கமுடியுமா?  இதுபோன்ற கேள்விகளுக்கு தமிழ்ச்செங்கோவையின்மூலம் நம்மால் பதிலளிக்கமுடியும். 
 
-Regular expressions are a powerful  mechanism with respect to searching text. They are a great way to express what we want to search, in a concise and precise way. Tamil computing requires to identify a word or a series of words based on their properties. For E.g, how will we find if a Tamil word is வன்றொடர்க்குற்றியலுகரம்,  or if  the two lines with 7 words we  got  could be a திருக்குறள். A regular expression engine that can search text based on properties will be very useful in such cases. The pattern ${குறள்} can represent a pattern for திருக்குறள்.
+Regular expressions are a powerful  mechanism with respect to searching text. They are a great way to express what we want to search, in a concise and precise way. Tamil computing requires to identify a word or a series of words based on their properties. For E.g, how will we find if a Tamil word is வன்றொடர்க்குற்றியலுகரம்,  or if  the two lines with 7 words we  got  could be a திருக்குறள். A regular expression engine that can search text based on properties can answer those questions. E.g) The pattern ${குறள்} can represent a pattern for திருக்குறள்.
 
 ## 1.2 சொவ்வறைஞர்பற்றிய குறிப்பு   (Overview of the Developer)
 எனது பெயர்  [வேல்முருகன் சுப்பிரமணியன்](mailto:henavel@gmail.com). 
-கடந்த 12 ஆண்டுகாலமாக  பெருநிறுவனங்களுக்கான சொவ்வறைகளை வடிவமைப்பதிலும் உருவாக்குவதிலும் பங்குபெற்றுவருகிறேன். நுட்பத்தின்வழி விளக்கப்படவியன்றவொன்றை வடிவமைப்பதிலும் உருவாக்குவதிலும் ஆர்வங்கொண்டவன்.
+கடந்த 12 ஆண்டுகாலமாக  பெருநிறுவனங்களுக்கான சொவ்வறைகளை வடிவமைப்பதிலும் உருவாக்குவதிலும் பங்குபெற்றுவருகிறேன். நுட்பத்தின்வழியில் விளக்கப்படவியன்றவொன்றை வடிவமைப்பதிலும் உருவாக்குவதிலும் ஆர்வங்கொண்டவன்.
 
 My Name is [Velmurugan Subramanian](mailto:henavel@gmail.com).
 I have been in the software product development industry for over 12 years. I love to model and code anything that I understand technically. 
 
 ## 1.3 திட்டமுன்மொழிவின்  பின்புலம்பற்றி  (Background of the Project Proposal)
 
-இந்த   திட்டத்தின் ஆக்கம்  நல்லமுடியும்நிலையை எட்டிவிட்டது. இருப்பினும்,  இந்த ஆக்கம் ஏற்கனவே யாவாவிலிருக்கும் அடிப்படையாக்கத்தை தழுவும்படிதான்  கட்டமைக்கப்பட்டுள்ளது. யாவாவின் அடிப்படையாக்கம்  தமிழ்போன்றமொழிகளின் தேவையை கருத்திற்கொண்டு அமைக்கப்பட்டதில்லை. எனவே, இந்த ஆக்கத்தின் வேகம் பலவழிகளில் தடைப்பட்டிருக்கின்றது. நாம் அடிப்படையாக்கத்தை தமிழ்போன்றமொழிகளை கருத்திற்கொண்டு செய்தால், இதன்வேகம் பன்மடங்கு கூடும். இருப்பினும், அதுபோன்றவற்றை செய்து, சோதித்து நல்லநிலையை எட்டச்செய்ய கடினவுழைப்பும் நேரமும் தேவை. இப்போதிருக்கும் பயன்பாடுகள் எந்த அளவிற்கு நமக்கு உதவுகின்றன, இதிலுள்ள  வேகக்குறைபாடுகள் எந்த அளவிற்கு நமது பயன்பாட்டிற்கு தடையாயிருக்கிறதென்பதைப்பொறுத்து  நாம் அடிப்படையாக்கத்தை தமிழ்வழியிற்செய்யவேண்டுமாவென்பதை தீர்மானிக்கமுடியுமென்று நான் கருதுகிறேன். இந்த ஆக்கத்தின்மூலம் சங்கத்தமிழிலக்கியங்களில்  நாம் வேண்டும்பலவற்றை  தேடமுடியும். தற்காலத்தின்  உரைநடையில் சொல்லப்படும் சந்தியிலக்கணங்களுக்கான தேடற்பாங்குகளை அமைத்து வலிமிகுந்திருக்கிறதா இல்லையாவெனபதை தேடிக்காணமுடியும்.  
+இந்த   திட்டத்தின் ஆக்கம்  நல்லமுடியும்நிலையை எட்டிவிட்டது. இருப்பினும்,  இந்த ஆக்கம் ஏற்கனவே யாவாவிலிருக்கும் அடிப்படையாக்கத்தை தழுவும்படிதான்  கட்டமைக்கப்பட்டுள்ளது. யாவாவின் அடிப்படையாக்கம்  தமிழ்போன்றமொழிகளின் தேவையை கருத்திற்கொண்டு அமைக்கப்பட்டதில்லை. எனவே, இந்த ஆக்கத்தின் வேகம் பலவழிகளில் தடைப்பட்டிருக்கின்றது. நாம் அடிப்படையாக்கத்தை தமிழ்போன்றமொழிகளை கருத்திற்கொண்டு செய்தால், இதன்வேகம் பன்மடங்கு கூடும். இருப்பினும், அதுபோன்றவற்றை செய்து, சோதித்து நல்லநிலையை எட்டச்செய்ய கடினவுழைப்பும் நேரமும் தேவை. 
 
-This project has been almost implemented on top of the Standard Java regular expression engine. The implemented Tamil regular expression engine is currently capable of generating standard Java regular expression which is then further compiled by Java. However, it will be much more performant if we develop a native Tamil regular expression engine. This could be proposed independently after assessing the usage of current implementation. The current implementation can be used to search any Tamil text source including but not limited to Tamil literatures of sangam-time.  The same can also be used to detect syntactical errors and  correct them in Tamil text based on its structure (not based on the interpreted meaning). 
+இப்போதிருக்கும் ஆக்கத்தின் பயன்பாடுகள் எந்த அளவிற்கு நமக்கு உதவுகின்றன, இதிலுள்ள  வேகக்குறைபாடுகள் எந்த அளவிற்கு நமது பயன்பாட்டிற்கு தடையாயிருக்கிறதென்பதைப்பொறுத்து  நாம் அடிப்படையாக்கத்தை தமிழ்வழியிற்செய்யவேண்டுமா வேண்டாமாவென்பதை தீர்மானிக்கமுடியுமென்று நான் கருதுகிறேன். இந்த ஆக்கத்தின்மூலம் சங்கத்தமிழிலக்கியங்களில்  நாம் வேண்டும்பலவற்றை  தேடமுடியும். தற்காலத்தின்  உரைநடையில் சொல்லப்படும் சந்தியிலக்கணங்களுக்கான தேடற்பாங்குகளை அமைத்து வலிமிகுந்திருக்கிறதா இல்லையாவெனபதை தேடிக்காணமுடியும்.  
+
+This project has been almost implemented on top of the Standard Java regular expression engine. From a Tamil regular expression, the implemented Tamil regular expression engine is capable of generating standard Java regular expression which is then further compiled by Java. However, it will be much more performant if we develop a native Tamil regular expression engine. This could be proposed independently after assessing the usage and effectiveness of current implementation. The current implementation can be used to search any Tamil text source including but not limited to Tamil literatures of sangam-time.  The same can also be used to detect syntactical errors and  correct them in Tamil text based on its structure (not based on the interpreted meaning). 
 
 ## 1.4 திட்டத்தின் மேலோட்டவடிவம்  (Scope of the project)
 
@@ -41,13 +43,13 @@ The deliverable will provide a following capabilities
         ${குறள்} will match a குறள் after making sure it compiles all the requirements for a குறள்வெண்பா.
   * A way to define custom expressions. Eg) Once after defining வன்றொடர்க்குற்றியலுகரம் = ${எழுத்து}*${வலிமெய்}${வலியுகரவரிசை}, the expression ${(வன்றொடர்க்குற்றியலுகரம்)} would match any வன்றொடர்க்குற்றியலுகரம்.
   * A way to compile a regular expression which could be in-built or custom defined. 
-  * A way to search for a compiled  pattern.
+  * A way to search unicode text with a compiled  pattern.
 
  
 # 2. செயல்திட்டம் (Work Management)
 
 ## 2.1 Stages and Deliverables
-The project is straight forward. This would deliver Java API that can compile a Tamil regular expression once and and the compiled expression can be used to search the patter for multiple times efficiently.
+The project is straight forward. This would deliver Java API that can compile a Tamil regular expression once and and the compiled expression can be used to search for that pattern for multiple times efficiently.
 
        TamilPatter p = TamilPatter.compile("${குறள்}"); 
        Matcher m = p.matcher("தொடிற்சுடின் அல்லது காமநோய் போல 
@@ -68,7 +70,7 @@ The project is straight forward. This would deliver Java API that can compile a 
 It is to be noted that the search engine is not just for Yaappu. Eg) the expression ${வன்றொடர்க்குற்றியலுகரம்}${இடைவெளி}${வலி} can find a match at "அவனுக்கு கொடுத்தான்" while it does not find any match at
 அவனுக்குக் கொடுத்தான். 
 
-Since the implementation is almost ready, this can be delivered in a couple of weeks. The source code is already in the public domain. TVA might create policies for this to be used by commercial software systems developed by third parties.
+Since the implementation is almost ready, this can be delivered in a couple of weeks. The source code is already in the [public domain](https://github.com/velsubra/Tamil/). TVA might create policies for this to be used by commercial software systems developed by third parties.
  
 
 #3. ஆக்கமுறையும் ஆக்கக்கலையும் (Methodology / Architecture)
