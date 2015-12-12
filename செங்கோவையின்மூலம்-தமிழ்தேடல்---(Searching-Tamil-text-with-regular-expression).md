@@ -81,7 +81,7 @@ It uses standard Java API guidelines. Provides API documentation, Sample code as
 This API is built on Java and thus it needs Java Runtime Environment (1.7 or later) to use this API
 
 #8 Risk Management   
-This project as such does not have any risks. However, this is usable only if we develop web applications on top of this.
+This project as such does not have any notable risks. However, this is usable only if we develop web applications on top of this. So, We should be able to develop end-user's  applications using this.
 
 
 #9.கண்காணிப்பு, கட்டுப்பாடு மற்றும் செயல்திறனறிக்கை  (Monitoring, Controlling and Reporting Mechanisms)
