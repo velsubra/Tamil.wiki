@@ -86,10 +86,15 @@ It is Java 1.7. As previously noted. search applications should be developed on 
 
 It uses standard Java API guidelines. Provides API documentation, Sample code as to how it can be used. Search applications to be used by end users needs to be developed on top of this. Standards for those application could be defined outside.
 
-#7. Assumptions, Dependencies and Constraints
+#7.அனுமானங்களும் சூழல்களும் (Assumptions, Dependencies and Constraints)
+இது யாவா(1.7)-இல் ஆக்கப்பட்டுள்ளது.
+
 This API is built on Java and thus it needs Java Runtime Environment (1.7 or later) to use this API
 
-#8 Risk Management   
+#8 திட்டம் பயன்படாமற்போவதற்கான வாய்ப்புகள் (Risk Management)
+
+இந்த திட்டம்மட்டுமே ஒரு பயன்பாட்டுச்சொவ்வறையைக்கொடுக்காது. இதற்குமேல் அது கட்டமைக்கப்படவேண்டும்.  அப்படி எந்த பயன்பாட்டுச்சொவ்வறைகளும் கட்டப்படவில்லையென்றால் இது பெரும்பாலும்  பயனற்றுப்போகும். எனவே, செங்கோவைவழித்தேடலுக்கான பயன்பாட்டுச்சொவ்வறைகள் வடிவமைக்கப்படவேண்டும். 
+   
 This project as such does not have any notable risks. However, this is usable only if we develop web applications on top of this. So, We should be able to develop end-user's  applications using this.
 
 
