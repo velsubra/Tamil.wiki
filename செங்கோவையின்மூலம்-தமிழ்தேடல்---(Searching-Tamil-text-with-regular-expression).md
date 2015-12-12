@@ -12,10 +12,10 @@ Regular expressions are a powerful  mechanism with respect to searching text. Th
 
 ## 1.2 சொவ்வறைஞர்பற்றிய குறிப்பு   (Overview of the Developer)
 எனது பெயர்: வேல்முருகன் சுப்பிரமணியன். 
-கடந்த 14 ஆண்டுகாலமாக  சொவ்வறைகளை பெருநிறுவனங்களில்  வடிமைத்தும்உருவாக்கியும்வருகிறேன். 
+கடந்த 12 ஆண்டுகாலமாக  பெருநிறுவனங்களுக்கான சொவ்வறைகளை வடிவமைப்பதிலும் உருவாக்குவதிலும் பங்குபெற்றுவருகிறேன். நுட்பத்தின்வழி விளக்கப்படவியன்றவொன்றை வடிவமைப்பதிலும் உருவாக்குவதிலும் ஆர்வங்கொண்டவன்.
 
 My Name : Velmurugan Subramanian
-I have been in the software development industry for over 14 years. I love to model and code anything that I understand technically. 
+I have been in the software product development industry for over 12 years. I love to model and code anything that I understand technically. 
 
 ## 1.3 திட்டமுன்மொழிவின்  பின்புலம்பற்றி  (Background of the Project Proposal)
 This project has been partially implemented on top of the Standard Java regular expression engine. The implemented Tamil regular expression engine is currently capable of generating standard Java regular expression which is then further compiled by Java. (However, it will be much more performant if we develop a native Tamil regular expression engine. This could be proposed independently after assessing the usage of current implementation). The current implementation can be used to search any Tamil text source including but not limited to Tamil literatures of sangam-time.  The same can also be used to detect syntactical errors and  correct them in Tamil text based on its structure (not based on the interpreted meaning). 
