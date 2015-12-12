@@ -74,8 +74,11 @@ This was developed in the pubic domain with ideas from different folks notably f
 #5. Development Environment
 It is Java 1.7. As previously noted. search applications should be developed on top of this. Search application must be developed on any Java based server environments as web applications. Those web applications can be exposed for public usage. 
 
-#6. Standards, Conventions and Guidelines 
-It uses standard Java API guidelines. Provides API documentation, Sample code as to how it can be used. Search application to be used by end users needs to be developed on top of this
+#6. தரப்பாடுகள் (Standards, Conventions and Guidelines)
+
+இது யாவாவழிச்சொவ்வறைகளுக்கான வழிமுறைகளின் தரப்பாட்டுடன் உருவாக்கப்பட்டுள்ளது. இது வெறும் வழிமுறையேயொழிய பயன்பாட்டுச்சொவ்வறையன்று. பயன்பாட்டுச்சொவ்வறைகள் இந்த வழிமுறையைப்பயன்படுத்தி கட்டமைக்கப்படவேண்டும். அவற்றுக்கான தரப்பாடுகளை தனியாக வரையறுக்கமுடியும். 
+
+It uses standard Java API guidelines. Provides API documentation, Sample code as to how it can be used. Search applications to be used by end users needs to be developed on top of this. Standards for those application could be defined outside.
 
 #7. Assumptions, Dependencies and Constraints
 This API is built on Java and thus it needs Java Runtime Environment (1.7 or later) to use this API
