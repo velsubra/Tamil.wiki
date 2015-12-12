@@ -11,10 +11,10 @@ Almost all the computer languages support regular expressions to search any text
 Regular expressions are a powerful  mechanism with respect to searching text. They are a great way to express what we want to search, in a concise and precise way. Tamil computing requires to identify a word or a series of words based on their properties. For E.g, how will we find if a Tamil word is வன்றொடர்க்குற்றியலுகரம்,  or if  the two lines with 7 words we  got  could be a திருக்குறள். A regular expression engine that can search text based on properties will be very useful in such cases. The pattern ${குறள்} can represent a pattern for திருக்குறள்.
 
 ## 1.2 சொவ்வறைஞர்பற்றிய குறிப்பு   (Overview of the Developer)
-எனது பெயர்: வேல்முருகன் சுப்பிரமணியன். 
+எனது பெயர்: [வேல்முருகன் சுப்பிரமணியன்](mailto:henavel@gmail.com) 
 கடந்த 12 ஆண்டுகாலமாக  பெருநிறுவனங்களுக்கான சொவ்வறைகளை வடிவமைப்பதிலும் உருவாக்குவதிலும் பங்குபெற்றுவருகிறேன். நுட்பத்தின்வழி விளக்கப்படவியன்றவொன்றை வடிவமைப்பதிலும் உருவாக்குவதிலும் ஆர்வங்கொண்டவன்.
 
-My Name :  
+My Name : [Velmurugan Subramanian](mailto:henavel@gmail.com)
 I have been in the software product development industry for over 12 years. I love to model and code anything that I understand technically. 
 
 ## 1.3 திட்டமுன்மொழிவின்  பின்புலம்பற்றி  (Background of the Project Proposal)
