@@ -117,7 +117,7 @@ Not scoped at this level. They need to be scoped in the end-user applications th
 
 #10. ஏற்பளவைகள் (Acceptance Criteria)
 
-இந்த செயல்திட்டங்கொடுக்கும் வழிமுறைகளின்மூலம்  கொடுக்கப்பட்டிருக்கும் கோப்பில் ஒன்றை அதற்கான  செங்கோவையின்வழியில் தேடிக்காணவியலவேண்டும். இதை சோதிக்க   யாவாமொழியில்(1.7) கடைநிலைப்பயன்பாட்டாளர்களுக்கான சொவ்வறைகளை வடிவமைக்கவியன்ற சொவ்வறைஞர்களின் உதவிவேண்டும். பயன்பாட்டுச்சொவ்வறைக்கான  வரையறைகளையோ நிர்ப்பந்தங்களோயோ ஏனைய தேவைகளையோ  இந்த திட்டம் நிர்ணயிப்பதில்லை.  அதுபோன்றவற்றை பயன்பாட்டுச்சொவ்வறைகளே வரையறுக்கும். இந்த திட்டத்தின் மூலநிரல் கட்டற்று அனைவருக்கும் கிடைக்கும்படியாக பொதுத்தளத்திலேயிருக்கும்.  
+இந்த செயல்திட்டங்கொடுக்கும் வழிமுறைகளின்மூலம்  கொடுக்கப்பட்டிருக்கும் கோப்பில் ஒன்றை அதற்கான  செங்கோவையின்வழியில் தேடிக்காணவியலவேண்டும். இதை சோதிக்க   யாவாமொழியில்(1.7) கடைநிலைப்பயன்பாட்டாளர்களுக்கான சொவ்வறைகளை வடிவமைக்கவியன்ற சொவ்வறைஞர்களின் உதவிவேண்டும். பயன்பாட்டுச்சொவ்வறைக்கான  வரையறைகளையோ நிர்ப்பந்தங்களையோ ஏனைய தேவைகளையோ  இந்த திட்டம் நிர்ணயிப்பதில்லை.  அதுபோன்றவற்றை பயன்பாட்டுச்சொவ்வறைகளே வரையறுக்கும். இந்த திட்டத்தின் மூலநிரல் கட்டற்று அனைவருக்கும் கிடைக்கும்படியாக பொதுத்தளத்திலேயிருக்கும்.  
 
 
-We need Java based Application developer to evaluate this API and use it in the sub-sequent end user applications.  This API requires JRE 1.7 or later to be tested or used. Further requirements on software and hardware will be determined by the applications that are built on top of this. The source code of this API is absolutely free and must be put on the public domain for further extension and enhancements.
+We need Java based Application developer to evaluate this API and use it in the subsequent end user applications.  This API requires JRE 1.7 or later to be tested or used. Further requirements on software and hardware will be determined by the applications that are built on top of this. The source code of this API is absolutely free and must be put on the public domain for further extension and enhancements.
