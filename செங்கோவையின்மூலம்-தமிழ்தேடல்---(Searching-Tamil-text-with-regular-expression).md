@@ -34,21 +34,20 @@ This project has been almost implemented on top of the Standard Java regular exp
 
 This should be implemented as a standalone library first. Then, different applications can be built using the search library. The scope of the proposal does not include implementing any end user application. However, sample applications using the library shall be created to show case how an useful application may be implemented. E.g) a web application that allows the end users to search sangam literature can be built on the library that this project can deliver.
 
-The deliverable will provide a following capabilities 
-  * A pre-defined set of regular expressions. 
-    
+The deliverable will provide the following capabilities 
+  * A pre-defined set of regular expressions.(more than 100 now)
         ${நெடில்} will mean any நெடில் Tamil Character. 
         ${நெடில்}+ will mean 1 or more continuous நெடில் characters. 
-        ${வெண்டளை} would match a வெண்டளை between two words after examining their யாப்பு  form. 
+        ${வெண்டளை} would match a வெண்டளை between two words after examining their யாப்பு  form.  Such expressions are defined on the basic primitives only.
         ${குறள்} will match a குறள் after making sure it compiles all the requirements for a குறள்வெண்பா.
-  * A way to define custom expressions. Eg) Once after defining வன்றொடர்க்குற்றியலுகரம் = ${எழுத்து}*${வலிமெய்}${வலியுகரவரிசை}, the expression ${(வன்றொடர்க்குற்றியலுகரம்)} would match any வன்றொடர்க்குற்றியலுகரம்.
+  * A way to define custom expressions. E.g) Once after defining வன்றொடர்க்குற்றியலுகரம் = ${எழுத்து}*${வலிமெய்}${வலியுகரவரிசை}, the expression ${(வன்றொடர்க்குற்றியலுகரம்)} would match any வன்றொடர்க்குற்றியலுகரம்.
   * A way to compile a regular expression which could be in-built or custom defined. 
-  * A way to search unicode text with a compiled  pattern.
+  * A way to search Unicode text with a compiled  pattern.
 
  
 # 2. செயல்திட்டம் (Work Management)
 
-## 2.1 Stages and Deliverables
+## 2.1 Stages and Deliverable
 The project is straight forward. This would deliver Java API that can compile a Tamil regular expression once and and the compiled expression can be used to search for that pattern for multiple times efficiently.
 
        TamilPattern p = TamilPattern.compile("${குறள்}"); 
@@ -67,7 +66,7 @@ The project is straight forward. This would deliver Java API that can compile a 
         The value of count will be here 6.
 
 ------
-It is to be noted that the search engine is not just for Yaappu. Eg) the expression ${வன்றொடர்க்குற்றியலுகரம்}${இடைவெளி}${வலி} can find a match at "அவனுக்கு கொடுத்தான்" while it does not find any match at
+It is to be noted that the search engine is not just for Yaappu. Eg) the expression ${வன்றொடர்க்குற்றியலுகரம்}${இடைவெளி}${வலி} can find a match at "**அவனுக்கு கொ**டுத்தான்" while it does not find any match at
 அவனுக்குக் கொடுத்தான். 
 
 Since the implementation is almost ready, this can be delivered in a couple of weeks. The source code is already in the [public domain](https://github.com/velsubra/Tamil/). TVA might create policies for this to be used by commercial software systems developed by third parties.
