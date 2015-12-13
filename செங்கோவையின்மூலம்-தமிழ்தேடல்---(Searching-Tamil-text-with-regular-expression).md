@@ -51,13 +51,13 @@ The deliverable will provide a following capabilities
 ## 2.1 Stages and Deliverables
 The project is straight forward. This would deliver Java API that can compile a Tamil regular expression once and and the compiled expression can be used to search for that pattern for multiple times efficiently.
 
-       TamilPatter p = TamilPatter.compile("${குறள்}"); 
+       TamilPattern p = TamilPattern.compile("${குறள்}"); 
        Matcher m = p.matcher("தொடிற்சுடின் அல்லது காமநோய் போல 
                               விடிற்சுடல் ஆற்றுமோ தீ");
        m.matches()  will return true.
 
 --------
-        TamilPatter p = TamilPatter.compile("${வெண்டளை}"); 
+        TamilPattern p = TamilPattern.compile("${வெண்டளை}"); 
         int count = 0;
         Matcher m = p.matcher("தொடிற்சுடின் அல்லது காமநோய் போல 
                                விடிற்சுடல் ஆற்றுமோ தீ");
