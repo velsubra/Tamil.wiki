@@ -66,7 +66,7 @@ The project is straight forward. This would deliver Java API that can compile a 
         The value of count will be here 6.
 
 ------
-It is to be noted that the search engine is not just for Yaappu. Eg) the expression ${வன்றொடர்க்குற்றியலுகரம்}${இடைவெளி}${வலி} can find a match at "**அவனுக்கு கொ**டுத்தான்" while it does not find any match at
+It is to be noted that the search engine is not just for Yaappu. Eg) the expression ${வன்றொடர்க்குற்றியலுகரம்}${இடைவெளி}${வலி} can find a match at "**_அவனுக்கு கொ_**டுத்தான்" while it does not find any match at
 அவனுக்குக் கொடுத்தான். 
 
 Since the implementation is almost ready, this can be delivered in a couple of weeks. The source code is already in the [public domain](https://github.com/velsubra/Tamil/). TVA might create policies for this to be used by commercial software systems developed by third parties.
