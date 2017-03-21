@@ -6,7 +6,8 @@
 * Make sure to switch to `develop` branch after cloning the repository.
 `git checkout develop`
 * The following steps are tested with JDK 1.7 and 1.8. However, if you want to get it running with Java 8, you might have to make a couple of changes
- * add `javax.xml.accessExternalSchema = all` to `path_to_jdk1.8/jre/lib/jaxp.properties` file to avoid [SAXParseException](http://stackoverflow.com/questions/23011547/webservice-client-generation-error-with-jdk8)
+ * add `javax.xml.accessExternalSchema = all` to `path_to_jdk1.8/jre/lib/jaxp.properties` file to avoid [SAXParseException](http://stackoverflow.com/questions/23011547/webservice-client-generation-error-with-jdk8) . Alternatively mvn clean install -Djavax.xml.accessExternalSchema=all also builds
+
  * add the configuration to [disable doclint](http://stackoverflow.com/questions/15886209/maven-is-not-working-in-java-8-when-javadoc-tags-are-incomplete) while generating javadocs for `tamil-word` module
 ```
 <plugin>
